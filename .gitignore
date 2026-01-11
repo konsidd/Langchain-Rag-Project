@@ -1,0 +1,15 @@
+# Ignore local environment variable files
+.env
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*.so
+venv/
+env/
+.venv/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
